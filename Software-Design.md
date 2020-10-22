@@ -1,1 +1,28 @@
 ## Here we explain the detailed working of the software.
+
+This document describes the design and functionality of the software.
+
+Environment
+The implementation will be in Python and runs on all Operating Systems
+
+Languages and Libraries Used
+We have used Python 3 along with Tkinter for making the GUI. Python libraries used were matplotlib, tkinter, numpy, re.
+
+Design Considerations
+There are two layouts which are used in the design. First one is the initial one where you select the file and second one where all the data is displayed. The data displayed is split into two columns which makes it easier for user to comprehend. The graphs are opened in a seperate window to make sure that user can easily download or zoom them and thus make it's better use.
+
+Code Design Practices
+The code is written using the basis of functional programming so as they can be used to avoid repetition of commands within the program. Also the code is well spaced and formatted for easier debugging for future contributors. Anycode written is well commented and explained.
+
+
+Frontend design
+
+Initial Page
+The initial screen when you run the code <FILE> has two buttons:-
+1. Browse Files button - It opens the file directory from where you can select the corresponding file to be run
+2. Run button - It runs the text analyser code for the chosen file.
+
+Second Page
+The screen is divided into two columns, first contains plot histogram button which is used to plot a histogram of word frequencies in a graph and below it are word statistics.
+The second column contains Browse Files button which you can choose to select another file and below it the Run button.
+Also there is functionality for searching words by the line of their occurence which is below the Run button.
