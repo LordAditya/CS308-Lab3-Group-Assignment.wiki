@@ -1,0 +1,1 @@
+## These are the Basic Requirements which the software intends to provide.
