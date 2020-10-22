@@ -10,4 +10,4 @@ Some of the functionalities provided by the software are -:
 4. GUI is provided in the software for the user to edit the input text file. The software opens the users default text editor for this purpose. Then the user can again get the mentioned requirement for the modified file.
 5. The software also provides an interface for the user to input another ascii text file (Say keywords.txt). The software pick the keywords from this file and displays the sentences from the former input file, which have these keywords. The sentences are again displayed on the user interface.
 
-See the Software Design page for the detailed information about the functionalities and user interface -: .[Software Design](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Software-Design/)
+See the Software Design page for the detailed information about the functionalities and user interface -: [Software Design](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Software-Design/)
