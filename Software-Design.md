@@ -26,3 +26,8 @@ Second Page
 The screen is divided into two columns, first contains plot histogram button which is used to plot a histogram of word frequencies in a graph and below it are word statistics.
 The second column contains Browse Files button which you can choose to select another file and below it the Run button.
 Also there is functionality for searching words by the line of their occurence which is below the Run button.
+
+Text Analysis
+Firstly while processing the sentences we have removed all the stopwords i.e. the commonly occuring words to help in better analysis.
+
+The regex library of Python3 is used for finding patterns and makes code much cleaner and better. 
