@@ -18,7 +18,7 @@ The code is written using the basis of functional programming so as they can be 
 ### Frontend design
 
 - <b>Initial Page</b>
-<p>The initial screen when you run the code <FILE> has two buttons:-
+<p>The initial screen when you run the .py file has two buttons:-
 1. Browse Files button - It opens the file directory from where you can select the corresponding file to be run
 2. Run button - It runs the text analyser code for the chosen file.</p>
 
