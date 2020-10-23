@@ -6,5 +6,5 @@ This is the temporary Documentation page for the project DocuStats.
 [Requirements](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Requirement-Specification)
 ## Software Design
 [Software Design](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Software-Design)
-## Scope for Improvements and Queries
+## Queries and Limitations
 [Queries](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Queries)
