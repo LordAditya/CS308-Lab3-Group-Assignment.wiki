@@ -43,3 +43,7 @@ Also there is functionality for searching words by the line of their occurence w
 
 ### Plotting
 We have plotted the frequencies of words so that it becomes easier to visualise the words and how much they are occuring rather than simply mentioning them as output which gives a shabby appearance.
+
+See the Requirements page for the detailed information about the requirements that user has -: [Requirements](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Requirement-Specification/)
+
+See the Queries page for the detailed information about the queries you have -: [Queries](https://github.com/LordAditya/CS308-Lab3-Group-Assignment/wiki/Queries/)
