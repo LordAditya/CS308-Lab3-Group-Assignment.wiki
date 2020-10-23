@@ -4,3 +4,4 @@
 * If there are more than one words with highest frequency, what should the output be?
 ## Limitations :
 * If the language of the input file is not English, then stop words can not be recognized.
+* If the text in the input file is not properly punctuated, then the results of text analysis will be not be upto the mark.
